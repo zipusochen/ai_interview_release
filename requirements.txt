@@ -1,0 +1,32 @@
+# Core backend
+Django>=5.0,<7.0
+python-dotenv>=1.0
+openai>=1.0
+requests>=2.31
+
+# Vector database and RAG ingestion
+chromadb>=0.5
+langchain-core>=0.3
+langchain-community>=0.3
+langchain-text-splitters>=0.3
+langchain-chroma>=0.2
+langchain-huggingface>=0.1
+sentence-transformers>=3.0
+
+# Data processing and document import
+numpy>=1.26
+pandas>=2.0
+docx2txt>=0.8
+
+# Voice input and TTS
+faster-whisper>=1.0
+ctranslate2>=4.0
+edge-tts>=6.1
+gTTS>=2.5
+
+# Optional talking-avatar video support
+opencv-python>=4.9
+
+# Local BERT demo/model utilities
+torch>=2.0
+transformers>=4.40
